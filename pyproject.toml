@@ -44,10 +44,10 @@ dependencies = [
 ecgtizer = "ecgtizer.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/your-org/ecgtizer"
-Documentation = "https://github.com/your-org/ecgtizer#readme"
-Repository = "https://github.com/your-org/ecgtizer"
-Issues = "https://github.com/your-org/ecgtizer/issues"
+Homepage = "https://github.com/UMMISCO/ecgtizer"
+Documentation = "https://github.com/UMMISCO/ecgtizer#readme"
+Repository = "https://github.com/UMMISCO/ecgtizer"
+Issues = "https://github.com/UMMISCO/ecgtizer/issues"
 
 [project.optional-dependencies]
 dev = [
