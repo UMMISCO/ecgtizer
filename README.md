@@ -108,7 +108,7 @@ sudo dnf install poppler-utils
 ### Install from source
 
 ```bash
-git clone https://github.com/your-org/ecgtizer.git
+git clone https://github.com/UMMISCO/ecgtizer.git
 cd ecgtizer
 pip install -e .
 ```
